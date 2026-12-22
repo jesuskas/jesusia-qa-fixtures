@@ -1,1 +1,15 @@
-<!doctype html><html><head><title>JESUSIA DOM QA</title></head><body><main id="qa"></main><script>document.querySelector('#qa').textContent='JESUSIA QA DOM 5291';</script></body></html>
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>JESUSIA DOM QA</title></head>
+<body>
+<main id="qa"></main>
+<script>
+const main = document.querySelector("#qa");
+const heading = document.createElement("h1");
+heading.textContent = "JESUSIA QA DOM 5291";
+const report = document.createElement("p");
+report.textContent = "El informe sintético registra tres lecturas de una estación de prueba sin conexión a servicios externos. La primera lectura es estable, la segunda marca una variación y la tercera confirma el retorno al valor esperado.";
+main.append(heading, report);
+</script>
+</body>
+</html>
